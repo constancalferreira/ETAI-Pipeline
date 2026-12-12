@@ -141,6 +141,16 @@ anomaly:
   "n_neighbors": 20                # lof: larger than the largest group of identical rows
   "random_state": 42               # isolation_forest
 
+explain:
+  enabled: true
+  n_rows: 1000
+  n_background: 100
+  n_repeats: 5
+  lime_num_features: 5
+  random_state: 42
+  ids: [9783, 2656]
+
+
 output:
   results_dir: "results"
   scoreboard: "results/runs.csv"
